@@ -16,6 +16,13 @@ Content-Type: application/json
 {
   "task": "Build your first API"
 }
+###add another
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{
+  "task": "Build your second API"
+}
 
 ### Delete the first todo
 DELETE http://localhost:3000/todos/0
