@@ -1,0 +1,21 @@
+### Get all todos
+GET http://localhost:3000/todos
+
+### Add new todo
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{
+  "task": "Learn REST Client"
+}
+
+### Add another
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{
+  "task": "Build your first API"
+}
+
+### Delete the first todo
+DELETE http://localhost:3000/todos/0
